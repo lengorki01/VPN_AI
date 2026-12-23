@@ -1,15 +1,18 @@
 {
-  "added": 151,
+  "added": 42,
   "dns_warnings": {
     "api5.cursor.sh/cloudflare": "ValueError: DNS status 3",
     "api5.cursor.sh/google": "ValueError: DNS status 3",
+    "api5.cursor.sh/system": "gaierror: [Errno -2] Name or service not known",
     "desktop.chat.openai.com/cloudflare": "ValueError: DNS status 3",
     "desktop.chat.openai.com/google": "ValueError: DNS status 3",
+    "desktop.chat.openai.com/system": "gaierror: [Errno -2] Name or service not known",
     "oaiusercontent.com/cloudflare": "No public IPv4 A records",
-    "oaiusercontent.com/google": "No public IPv4 A records"
+    "oaiusercontent.com/google": "No public IPv4 A records",
+    "oaiusercontent.com/system": "gaierror: [Errno -5] No address associated with hostname"
   },
   "domain_count": 78,
-  "entries": 151,
+  "entries": 193,
   "groups_live_domains": {
     "ChatGPT": 17,
     "Claude": 7,
@@ -30,8 +33,9 @@
   "live_domains": 75,
   "removed": 0,
   "sources": [
+    "system",
     "google",
     "cloudflare"
   ],
-  "updated_utc": "2026-12-23T11:59:08Z"
+  "updated_utc": "2026-12-23T14:16:08Z"
 }
