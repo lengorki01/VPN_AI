@@ -1,0 +1,25 @@
+{
+  "groups": {
+    "ChatGPT": ["chatgpt.com","chat.openai.com","openai.com","api.openai.com","auth.openai.com","auth0.openai.com","setup.auth.openai.com","ws.chatgpt.com","ab.chatgpt.com","cdn.oaistatic.com","files.oaiusercontent.com","cdn.openaimerge.com","desktop.chat.openai.com","android.chat.openai.com","ios.chat.openai.com","tcr9i.chat.openai.com","oaistatic.com","oaiusercontent.com","challenges.cloudflare.com"],
+    "Codex": ["chatgpt.com","api.openai.com","platform.openai.com","cdn.platform.openai.com","auth.openai.com"],
+    "Sora": ["sora.com","sora.chatgpt.com"],
+    "Claude": ["claude.ai","claude.com","anthropic.com","api.anthropic.com","console.anthropic.com","platform.claude.com","assets-proxy.anthropic.com"],
+    "Gemini": ["gemini.google.com","aistudio.google.com","generativelanguage.googleapis.com"],
+    "NotebookLM": ["notebooklm.google.com"],
+    "Microsoft Copilot": ["copilot.microsoft.com"],
+    "Grok": ["grok.com","x.ai","api.x.ai","accounts.x.ai"],
+    "Perplexity": ["perplexity.ai","www.perplexity.ai","api.perplexity.ai"],
+    "GitHub Copilot": ["api.githubcopilot.com","copilot-proxy.githubusercontent.com","copilot.githubusercontent.com","github.com","api.github.com","github.githubassets.com"],
+    "Cursor": ["cursor.com","api2.cursor.sh","api3.cursor.sh","api4.cursor.sh","api5.cursor.sh","repo42.cursor.sh","authenticator.cursor.sh","marketplace.cursorapi.com","cursor-cdn.com","downloads.cursor.com"],
+    "DeepSeek": ["deepseek.com","chat.deepseek.com","api.deepseek.com","platform.deepseek.com"],
+    "Mistral": ["mistral.ai","chat.mistral.ai","api.mistral.ai","console.mistral.ai"],
+    "Qwen": ["qwen.ai","chat.qwen.ai","qwenlm.github.io","dashscope.aliyuncs.com","dashscope-intl.aliyuncs.com"],
+    "OpenRouter": ["openrouter.ai"]
+  },
+  "optional_domains": ["cdn.workos.com","forwarder.workos.com","frontend-apps-multi-region.workos.com","images.workoscdn.com","setup.workos.com","workos.imgix.net"],
+  "disabled_shared_domains": ["accounts.google.com","login.microsoftonline.com","js.stripe.com","js.intercomcdn.com","avatars.githubusercontent.com","gstatic.com","googleapis.com","ytimg.com"],
+  "retention_hours": 24,
+  "min_live_fraction": 0.5,
+  "min_previous_fraction": 0.6,
+  "max_entries": 5000
+}

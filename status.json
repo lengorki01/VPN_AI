@@ -1,0 +1,37 @@
+{
+  "added": 151,
+  "dns_warnings": {
+    "api5.cursor.sh/cloudflare": "ValueError: DNS status 3",
+    "api5.cursor.sh/google": "ValueError: DNS status 3",
+    "desktop.chat.openai.com/cloudflare": "ValueError: DNS status 3",
+    "desktop.chat.openai.com/google": "ValueError: DNS status 3",
+    "oaiusercontent.com/cloudflare": "No public IPv4 A records",
+    "oaiusercontent.com/google": "No public IPv4 A records"
+  },
+  "domain_count": 78,
+  "entries": 151,
+  "groups_live_domains": {
+    "ChatGPT": 17,
+    "Claude": 7,
+    "Codex": 5,
+    "Cursor": 9,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "GitHub Copilot": 6,
+    "Grok": 4,
+    "Microsoft Copilot": 1,
+    "Mistral": 4,
+    "NotebookLM": 1,
+    "OpenRouter": 1,
+    "Perplexity": 3,
+    "Qwen": 5,
+    "Sora": 2
+  },
+  "live_domains": 75,
+  "removed": 0,
+  "sources": [
+    "google",
+    "cloudflare"
+  ],
+  "updated_utc": "2026-12-23T11:59:08Z"
+}
