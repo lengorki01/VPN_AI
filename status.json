@@ -1,5 +1,5 @@
 {
-  "added": 26,
+  "added": 16,
   "dns_warnings": {
     "api5.cursor.sh/cloudflare": "ValueError: DNS status 3",
     "api5.cursor.sh/google": "ValueError: DNS status 3",
@@ -12,7 +12,7 @@
     "oaiusercontent.com/system": "gaierror: [Errno -5] No address associated with hostname"
   },
   "domain_count": 78,
-  "entries": 304,
+  "entries": 320,
   "groups_live_domains": {
     "ChatGPT": 17,
     "Claude": 7,
@@ -31,11 +31,11 @@
     "Sora": 2
   },
   "live_domains": 75,
-  "removed": 20,
+  "removed": 0,
   "sources": [
     "system",
     "google",
     "cloudflare"
   ],
-  "updated_utc": "2026-12-25T05:05:10Z"
+  "updated_utc": "2026-12-25T08:57:42Z"
 }
