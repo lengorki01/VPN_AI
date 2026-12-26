@@ -1,6 +1,7 @@
 {
-  "added": 13,
+  "added": 4,
   "dns_warnings": {
+    "api.github.com/system": "No public IPv4 A records",
     "api5.cursor.sh/cloudflare": "ValueError: DNS status 3",
     "api5.cursor.sh/google": "ValueError: DNS status 3",
     "api5.cursor.sh/system": "gaierror: [Errno -2] Name or service not known",
@@ -12,7 +13,7 @@
     "oaiusercontent.com/system": "gaierror: [Errno -5] No address associated with hostname"
   },
   "domain_count": 78,
-  "entries": 336,
+  "entries": 337,
   "groups_live_domains": {
     "ChatGPT": 17,
     "Claude": 7,
@@ -37,5 +38,5 @@
     "google",
     "cloudflare"
   ],
-  "updated_utc": "2026-12-26T12:57:57Z"
+  "updated_utc": "2026-12-26T16:46:17Z"
 }
